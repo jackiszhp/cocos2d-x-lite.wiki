@@ -36,4 +36,11 @@ multiple EAGLContex with a shared group vs. 1 EAGLContext with multiple destinat
 I check the code, for iOS, the only place to init context is in [CCEAGLView setupGLContext], so seems to be 1 EAGLContext with multiple destination frame buffers.
 
 
+glFramebufferTexture2D appears in
+
+     CCRednderTexture.cpp. RenderTexture::initFramebuffer()
+            here the FrameBuffer allocated in CCEAGLView(_mainFBO) and allocated locally are associated. 
+     DeviceGraphics   attach(GLenum location, const RenderTarget* target)
+     DeviceGraphics::setFrameBuffer
+     CCGLView-desktop
 
