@@ -9,6 +9,7 @@ One goal of this fork is to add a resumable pause of the game loop.
 at present, I am testing it on iOS platform.
 
 In CCApplication-ios.mm, I add
+
     void Application: pause(){
        if(_delegate){
         [(MainLoop *)_delegate stopMainLoop];
