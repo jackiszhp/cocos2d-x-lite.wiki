@@ -38,9 +38,15 @@ I check the code, for iOS, the only place to init context is in [CCEAGLView setu
 
 glFramebufferTexture2D appears in
 
-     CCRednderTexture.cpp. RenderTexture::initFramebuffer()
-            here the FrameBuffer allocated in CCEAGLView(_mainFBO) and allocated locally are associated. 
-     DeviceGraphics   attach(GLenum location, const RenderTarget* target)
-     DeviceGraphics::setFrameBuffer
-     CCGLView-desktop
+     job_opengl_manual.cpp
+         static bool JSB_glFramebufferTexture2D(se::State& s)
+         static bool JSB_glFlushCommand(se::State& s)
+     CCRednderTexture.cpp. 
+         void RenderTexture::initFramebuffer()
+            here the FrameBuffer allocated in CCEAGLView(_mainFBO) and allocated locally are associated? 
+     DeviceGraphics   
+         void attach(GLenum location, const RenderTarget* target)
+         void DeviceGraphics::setFrameBuffer(const FrameBuffer* fb)
+     CCGLView-desktop 
+            I am using iOS, so I don't care.
 
