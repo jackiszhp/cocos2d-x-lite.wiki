@@ -29,3 +29,11 @@ In CCApplication-ios.mm, I add
     }
 
 but it does not work. I do not know how does gfx utilizes opengl es.
+
+
+multiple EAGLContex with a shared group vs. 1 EAGLContext with multiple destination frame buffer?
+
+I check the code, for iOS, the only place to init context is in [CCEAGLView setupGLContext], so seems to be 1 EAGLContext with multiple destination frame buffers.
+
+
+
