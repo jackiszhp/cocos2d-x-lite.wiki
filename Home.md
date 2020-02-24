@@ -66,3 +66,8 @@ glFramebufferRenderbuffer is used in
          - (BOOL) createAndAttachDepthBuffer
     CCEAGLView-desktop
            I am using iOS, so I don't care.
+
+
+
+there are many glGenBuffer scattered in many different places, if we destroy the GLContext, and then reunited the GLContext, then all those buffer should be reinited.
+
